@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Sauryaman Bisen">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sign in to your MONTGOMERY account to save properties, contact agents, and manage your listings.">
+    <title>Sign In | MONTGOMERY</title>
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+  </head>
+  <body class="auth-page">
+
+    <header class="header header-auth">
+      <div class="container header-container">
+        <a href="index.html" class="logo" aria-label="MONTGOMERY Home">
+          <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 2.5 L30.5 15.5 L27 19 L16 9.5 L5 19 L1.5 15.5 Z" fill="currentColor"/>
+            <path d="M16 13.5 L24 20.5 V30 H19 V21 H13 V30 H8 V20.5 Z" fill="currentColor"/>
+          </svg>
+          <span class="logo-text">MONTGOMERY</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="auth-page-animated">
+      <div class="container animated-auth-box" id="animatedAuthBox">
+        <!-- Curved background shapes (Red-orange diagonal glow) -->
+        <div class="curved-shape" aria-hidden="true"></div>
+        <div class="curved-shape2" aria-hidden="true"></div>
+
+        <!-- LOGIN FORM (Left Panel) -->
+        <div class="form-box Login">
+          <h2 class="animation" style="--D:0; --li:21; --S:0;">Login</h2>
+          <form id="animatedLoginForm" novalidate>
+            <div class="input-box animation" style="--D:1; --li:20; --S:1;">
+              <input type="text" id="animatedLoginUser" required autocomplete="username">
+              <label for="animatedLoginUser">Username</label>
+              <span class="material-symbols-rounded input-ico" aria-hidden="true">person</span>
+            </div>
+
+            <div class="input-box animation" style="--D:2; --li:19; --S:2;">
+              <input type="password" id="animatedLoginPass" required autocomplete="current-password">
+              <label for="animatedLoginPass">Password</label>
+              <span class="material-symbols-rounded input-ico" aria-hidden="true">lock</span>
+            </div>
+
+            <div class="animated-auth-feedback" id="animatedLoginFeedback"></div>
+
+            <button type="submit" class="btn animation" id="animatedLoginBtn" style="--D:3; --li:18; --S:3;">
+              <span class="btn-text">Login</span>
+              <span class="btn-loader" style="display:none;"></span>
+            </button>
+
+              <div class="regi-link animation" style="--D:4; --li:17; --S:4;">
+                <p>Don't have an account? <a href="#" class="SignUpLink" id="toggleToRegister">Sign Up</a></p>
+              </div>
+            </form>
+        </div>
+
+        <!-- LOGIN INFO (Right Panel) -->
+        <div class="info-content Login">
+          <h2 class="animation" style="--D:0; --li:21; --S:0;">WELCOME<br>BACK!</h2>
+          <p class="animation" style="--D:1; --li:20; --S:1;">We are happy to have you with us again. If you need anything, we are here to help.</p>
+        </div>
+
+        <!-- REGISTER FORM (Right Panel) -->
+        <div class="form-box Register">
+          <h2 class="animation" style="--li:17; --D:0; --S:0;">Sign Up</h2>
+          <form id="animatedRegisterForm" novalidate>
+            <div class="input-box animation" style="--li:18; --D:1; --S:1;">
+              <input type="text" id="animatedRegUser" required autocomplete="name">
+              <label for="animatedRegUser">Username</label>
+              <span class="material-symbols-rounded input-ico" aria-hidden="true">person</span>
+            </div>
+
+            <div class="input-box animation" style="--li:19; --D:2; --S:2;">
+              <input type="email" id="animatedRegEmail" required autocomplete="email">
+              <label for="animatedRegEmail">Email</label>
+              <span class="material-symbols-rounded input-ico" aria-hidden="true">mail</span>
+            </div>
+
+            <div class="input-box animation" style="--li:20; --D:3; --S:3;">
+              <input type="password" id="animatedRegPass" required autocomplete="new-password">
+              <label for="animatedRegPass">Password</label>
+              <span class="material-symbols-rounded input-ico" aria-hidden="true">lock</span>
+            </div>
+
+            <div class="animated-auth-feedback" id="animatedRegFeedback"></div>
+
+            <button type="submit" class="btn animation" id="animatedRegBtn" style="--li:21; --D:4; --S:4;">
+              <span class="btn-text">Sign Up</span>
+              <span class="btn-loader" style="display:none;"></span>
+            </button>
+
+            <div class="regi-link animation" style="--li:22; --D:5; --S:5;">
+              <p>Already have an account? <a href="#" class="SignInLink" id="toggleToLogin">Sign In</a></p>
+            </div>
+          </form>
+        </div>
+
+        <!-- REGISTER INFO (Left Panel) -->
+        <div class="info-content Register">
+          <h2 class="animation" style="--li:17; --D:0; --S:0;">WELCOME!</h2>
+          <p class="animation" style="--li:18; --D:1; --S:1;">We are happy to have you join us. If you need anything, we are here to help.</p>
+        </div>
+
+      </div>
+    </main>
+
+    <script src="./assets/js/auth.js"></script>
+  </body>
+</html>
